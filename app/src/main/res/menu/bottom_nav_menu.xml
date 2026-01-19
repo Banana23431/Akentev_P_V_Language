@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/book1"
+        android:title="Словарь"
+        android:icon="@drawable/book1"/>
+    <item
+        android:id="@+id/test"
+        android:title="Изучить"
+        android:icon="@drawable/test"/>
+    <item
+        android:id="@+id/plus"
+        android:title="Добавить"
+        android:icon="@drawable/plus"/>
+</menu>
